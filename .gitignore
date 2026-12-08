@@ -1,0 +1,8 @@
+# personal window position/size
+widget_config.json
+
+# batch helpers kept local
+*.bat
+
+__pycache__/
+*.pyc
